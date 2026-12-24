@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1740" viewBox="0 0 1500 1740" role="img" aria-labelledby="title desc">
+<title id="title">动画设计 2.2架构图</title>
+<desc id="desc">原创编导或按需拉片，分镜与全片粗剪，比较并选定视觉预设。路线一 · 逐帧绘制、路线二 · 三维动画、路线三 · 分层合成。同条件试片与比较，确认动态样片，完成全片并导出，检查技术质量，六个视角审片。成片达标？未通过则定位问题并重新试制，通过则交付成片与源工程，归档动作卡与样例。</desc>
+<rect x="0" y="0" width="1500" height="1740" rx="0" fill="#181818" stroke="#181818" stroke-width="2"/>
+<rect x="371" y="22" width="334" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="538" y="80" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">原创编导或按需拉片</text>
+<path d="M538 138 L538 193 M538 193 L531 185 M538 193 L545 185" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="374" y="206" width="328" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="538" y="264" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">分镜与全片粗剪</text>
+<path d="M538 322 L538 377 M538 377 L531 369 M538 377 L545 369" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="371" y="390" width="334" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="538" y="448" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">比较并选定视觉预设</text>
+<rect x="22" y="574" width="316" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="180" y="632" dy=".36em" text-anchor="middle" font-size="28" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">路线一 · 逐帧绘制</text>
+<path d="M448 506 L448 526 Q448 540 434 540 L194 540 Q180 540 180 554 L180 562 M180 562 L173 554 M180 562 L187 554" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="M180 690 L180 853 M180 853 L173 845 M180 853 L187 845" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="380" y="574" width="316" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="538" y="632" dy=".36em" text-anchor="middle" font-size="28" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">路线二 · 三维动画</text>
+<path d="M538 506 L538 562 M538 562 L531 554 M538 562 L545 554" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="M538 690 L538 720 Q538 734 524 734 L269 734 Q255 734 255 748 L255 853 M255 853 L248 845 M255 853 L262 845" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="738" y="574" width="316" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="896" y="632" dy=".36em" text-anchor="middle" font-size="28" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">路线三 · 分层合成</text>
+<path d="M628 506 L628 526 Q628 540 642 540 L882 540 Q896 540 896 554 L896 562 M896 562 L889 554 M896 562 L903 554" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="M896 690 L896 760 Q896 774 882 774 L344 774 Q330 774 330 788 L330 853 M330 853 L323 845 M330 853 L337 845" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="58" y="866" width="394" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="255" y="924" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">同条件试片与比较</text>
+<path d="M255 982 L255 1038 M255 1038 L248 1030 M255 1038 L262 1030" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="58" y="1050" width="394" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="255" y="1108" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">确认动态样片</text>
+<path d="M255 1166 L255 1222 M255 1222 L248 1214 M255 1222 L262 1214" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="58" y="1234" width="394" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="255" y="1292" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">完成全片并导出</text>
+<path d="M255 1350 L255 1406 M255 1406 L248 1398 M255 1406 L262 1398" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="58" y="1418" width="394" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="255" y="1476" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">检查技术质量</text>
+<path d="M255 1534 L255 1590 M255 1590 L248 1582 M255 1590 L262 1582" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="58" y="1602" width="394" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="255" y="1660" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">六个视角审片</text>
+<rect x="1092" y="574" width="316" height="116" rx="32" fill="#2b101c" stroke="#74354f" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="1250" y="632" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">成片达标？</text>
+<path d="M1170 690 L1170 803 Q1170 817 1156 817 L724 817 Q710 817 710 831 L710 884 M710 884 L703 876 M710 884 L717 876" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="671" y="897" width="78" height="54" rx="27" fill="#2b101c" stroke="#74354f" stroke-width="2"/>
+<text x="710" y="924" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">否</text>
+<path d="M710 951 L710 1038 M710 1038 L703 1030 M710 1038 L717 1030" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="518" y="1050" width="384" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="710" y="1108" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">定位问题并重新试制</text>
+<path d="M710 1166 L710 1361 Q710 1375 696 1375 L369 1375 Q355 1375 355 1389 L355 1406 M355 1406 L348 1398 M355 1406 L362 1398" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<path d="M1250 690 L1250 884 M1250 884 L1243 876 M1250 884 L1257 876" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="1211" y="897" width="78" height="54" rx="27" fill="#2b101c" stroke="#74354f" stroke-width="2"/>
+<text x="1250" y="924" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">是</text>
+<path d="M1250 951 L1250 1038 M1250 1038 L1243 1030 M1250 1038 L1257 1030" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="1063" y="1050" width="374" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="1250" y="1108" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">交付成片与源工程</text>
+<path d="M1250 1166 L1250 1222 M1250 1222 L1243 1214 M1250 1222 L1257 1214" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+<rect x="1063" y="1234" width="374" height="116" rx="32" fill="#4c1f32" stroke="#563847" stroke-width="2"/>
+<text x="1250" y="1292" dy=".36em" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc0dc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">归档动作卡与样例</text>
+<path d="M452 1660 L1458 1660 Q1472 1660 1472 1646 L1472 755 Q1472 741 1458 741 L1356 741 Q1342 741 1342 727 L1342 703 M1342 703 L1349 711 M1342 703 L1335 711" stroke="#919191" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+</svg>
