@@ -1,30 +1,92 @@
 # 动画设计思考 2.2
 
-从原创故事或参考片出发，用动态分镜验证节奏，再对照技术样片并复查成片。
+从一句主题、一段参考片或一条修改意见开始，组织剧本、分镜、技术试片和成片复查。可以只做其中一段，也可以从零制作整部短片。
 
-## 架构图
+[下载 ZIP](https://github.com/tkaiz0406/animation-design-thinking/archive/refs/heads/main.zip) · [安装方法](#安装方法) · [使用案例](#使用案例) · [查看完整规则](SKILL.md)
 
-[![动画设计 2.2工作流程](docs/architecture.svg)](docs/architecture.svg)
+**第一次使用，可以这样说**
 
-图示为多镜头新作的主流程。技术路线仅为示例，复杂动作先对比两条可行路线，必要时再试第三条。达到停止条件仍未通过时，保留最佳版本并说明差距。
+> 使用 `animation-design-thinking`，只写一段 15 秒的无对白分镜。清晨，一把被遗忘的伞在城市里几经转手，回到主人身边。每镜写出动作、后果和下一镜如何接住。
 
-## 安装
+## 设计理念
 
-下载仓库 ZIP 并解压，将包含 [SKILL.md](SKILL.md) 的目录命名为 `animation-design-thinking`，保留子目录结构，放入所用工具的技能目录。
+一只手把纸飞机递给另一只手，画面能否成立，关键在交接的几帧。接收者有没有握稳？递出者何时松开？纸飞机有没有突然跳位？这套流程把“看起来有点假”拆成能逐帧检查的问题。
 
-| 工具 | 用户技能目录 |
+制作时先用**全片动态分镜**看故事和节奏，再用**局部动态样片**检查最难的动作与画面。这样可以在精修前发现切镜太快、因果断裂或技术路线不可行。
+
+## 核心优势
+
+- **区分原创和借鉴。** 只有主题也能开始。只想借运镜时，可以保留自己的故事、角色、配色和节奏。
+- **在同一条件下比较方法。** 复杂镜头先试最难的两秒，固定机位、时长和帧率，对比接触、遮挡、连续性、修改成本与导出耗时。
+- **对实际成片做两轮检查。** 先看技术问题，再从美术、动画、摄影、声音、剪辑和观众六个角度重看。自评与独立审片分别标明。
+- **让修复可以复查。** 用时间码标出问题，修后重放同一段。把可复现的动作、参数和失败条件写进动作卡。
+
+## 工作流程
+
+| 你提供的内容 | 从哪里开始 | 默认停在哪里 |
+| --- | --- | --- |
+| 一句话主题 | 原创编导、镜头表 | 新作先交样片 |
+| 参考片，只想学做法 | 正常观看、逐帧拆解 | 拉片表、可跳转网页和三项可迁移技法 |
+| 指定借鉴节奏或镜头 | 标出锁定项，只分析指定维度 | 用原创内容做样片 |
+| 已有成片，只想听意见 | 只读审片 | 带时间码的证据与建议，不改源文件 |
+
+**多镜头新作**通常按以下顺序推进。
+
+1. 写清每镜动作及后果，用线稿或灰模按实际时长粗剪，检查因果、节奏和切点。
+2. 在最难的同一瞬间比较 2–3 个视觉方向。已有明确风格时直接沿用。
+3. 复杂动作先对照两条可行技术路线，必要时再试第三条。简单修复可以只验证一条。
+4. 新作或大改先交完整文案或视觉脚本、3–5 张带时间码的实帧、1–2 段通常为 5–10 秒的样片。确认后再完成全片，已确认或明确跳过本次确认时直接继续。
+5. 复查实际导出文件，按时间码修复。预算耗尽或连续两轮无改善时，保留最佳版本并说明遗留问题。
+
+### 架构图
+
+[![动画设计思考 2.2工作流程](docs/architecture.svg)](docs/architecture.svg)
+
+## 安装方法
+
+1. [下载仓库 ZIP](https://github.com/tkaiz0406/animation-design-thinking/archive/refs/heads/main.zip) 并解压。找到直接包含 `SKILL.md` 的文件夹，去掉文件夹名末尾的 `-main`，保留名称 `animation-design-thinking`。
+2. 按所用工具选择下方一个位置，放入整个文件夹。已有同名版本时，先把旧版备份到技能目录之外。`~` 表示用户主目录，Windows 下通常对应 `%USERPROFILE%`。
+3. 打开新会话，复制本文开头的示例。如果工具找不到技能，核对实际文件路径，避免解压后多套一层目录。
+
+| 工具 | 安装后的入口文件 |
 | --- | --- |
-| Codex | `~/.codex/skills/` |
-| Claude Code | `~/.claude/skills/` |
-| WorkBuddy | `~/.workbuddy/skills/` |
-| DeepSeek Harness | `~/.dsh/skills/` |
+| Codex | `~/.codex/skills/animation-design-thinking/SKILL.md` |
+| Claude Code | `~/.claude/skills/animation-design-thinking/SKILL.md` |
+| WorkBuddy | `~/.workbuddy/skills/animation-design-thinking/SKILL.md` |
+| DeepSeek Harness | `~/.dsh/skills/animation-design-thinking/SKILL.md` |
 
-打开新会话，用技能名 `animation-design-thinking` 和具体任务调用。
+请保留所有子目录。写脚本或分镜可直接开始。使用仓库内的 [离线媒体检查脚本](scripts/media.py) 需要 **Python 3.9+、FFmpeg 和 ffprobe**。可在终端检查工具是否可用。
 
-## 示例
+```sh
+python --version
+ffmpeg -version
+ffprobe -version
+```
 
-> 做一段两只手交接纸飞机的动画。先用动态分镜验证动作，再试拍最难的交接段，给我样片确认。
+若系统使用 `python3`，替换第一行的命令名。实际渲染另需对应的制作环境。未能播放或导出时，应说明哪些检查尚未完成。默认静音，需要配乐或配音时请在任务中注明。
 
-[镜头与复测模板](templates/) · [调用示例](references/prompts.md) · [试片与回退](references/decisions.md)
+## 使用案例
 
-媒体分析工具见 [scripts/media.py](scripts/media.py)。实际渲染和媒体处理取决于本机工具。第三方参考快照保留在 [upstream](references/upstream)，各自的许可文件随原文提供。
+### 做一段角色交接动画
+
+> 使用 animation-design-thinking，做一段两个孩子隔着窗台传纸飞机的动画。先用粗剪确认动作顺序，再对照两种交接方法。先交样片，暂不制作全片。
+
+**预期结果**　检查握稳、松手和遮挡的先后顺序，比较同一动作的样片，说明选用哪条路线及原因。
+
+### 只借参考片的镜头运动
+
+> 使用 animation-design-thinking，参考我上传视频的 00:04–00:09，只借它从窗外推进室内的运镜。场景换成清晨的旧书店，故事和色彩自行设计。
+
+**预期结果**　先说明能观察到的机位、速度和遮挡变化，再把这些规律写入新的镜头。请附上可读取的视频。
+
+### 修复一小段脚滑
+
+> 使用 animation-design-thinking，附件里 00:02–00:04 的右脚像在滑。只修这一段，保留机位和人物节奏。给我修改前后同时间码的对照。
+
+**预期结果**　先检查脚底和地面的接触帧，再验证修复段及前后衔接。要直接修改源动作，请同时提供可编辑工程。
+
+## 制作资料
+
+[调用示例](references/prompts.md) · [试片与回退](references/decisions.md) · [镜头表](templates/shots.csv) · [试片对照表](templates/trials.csv) · [审片表](templates/review.csv) · [动作卡](assets/action.md) · [动作索引](templates/motion-index.csv)
+
+第三方参考快照保存在 [references/upstream](references/upstream/)，各自的许可文件随原文提供。
