@@ -1,0 +1,13 @@
+interface:
+  display_name: 动画原创与参考学习
+  short_description: 从主题创作动画，按需拆解参考片或混合多种技法，先试关键动作再复查成片
+  default_prompt: 使用 $animation-design-thinking 按我的主题或参考片制作动画，先展示关键动作样片。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

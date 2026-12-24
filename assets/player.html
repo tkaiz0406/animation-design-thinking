@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动作拉片</title>
+<style>body{background:#11171d;color:#e5e9ec;font:16px/1.6 system-ui;max-width:960px;margin:auto;padding:16px}video,canvas{width:100%;max-height:51vh}button,select{background:#22303b;color:inherit;border:0;border-radius:6px;padding:10px;margin:3px;cursor:pointer}button.active,dt,output{color:#79ead3}dd{margin:0 0 9px}dl{white-space:pre-wrap}nav{max-height:20vh;overflow:auto}</style>
+<h2>动作拉片　<output></output></h2><video playsinline controls></video><canvas width="900" height="64"></canvas>
+<section><button id="prev">上一帧</button><button id="next">下一帧</button><select><option>1</option><option>0.5</option><option>0.25</option></select> 倍　<label><input type="checkbox">循环选段</label></section><nav></nav><dl></dl>
+<script>
+const [src,rows,pts,wave]=/*DATA*/,q=s=>document.querySelector(s),v=q('video'),c=q('canvas').getContext('2d');
+v.src=src;let a=0,b=0;
+function pick(i){let r=rows[i];a=+r[0];b=+r[1];v.pause();v.currentTime=a;
+q('dl').replaceChildren();['观察','推断及依据','存疑与验证','运动与转场','声音落点'].forEach((key,j)=>{for(let [tag,val] of [['dt',key],['dd',r[j+3]]]){let e=document.createElement(tag);e.textContent=val;q('dl').append(e)}});document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',j===i))}
+rows.forEach((r,i)=>{let el=document.createElement('button');el.textContent=r[0]+'–'+r[1]+'s  '+r[2];el.onclick=()=>pick(i);q('nav').append(el)});
+v.onloadedmetadata=()=>pick(0);v.onerror=()=>q('output').textContent='无法解码，请换兼容的视频格式';
+function step(d){v.pause();q('input').checked=false;let l=0,h=pts.length;while(l<h){let m=(l+h)>>1;if(pts[m]<=v.currentTime+.00001)l=m+1;else h=m}v.currentTime=pts[Math.max(0,Math.min(pts.length-1,l-1+d))]+.000001}
+q('#prev').onclick=()=>step(-1);q('#next').onclick=()=>step(1);q('select').onchange=e=>v.playbackRate=+e.target.value;
+function tick(){if(v.readyState){let t=v.currentTime;if(q('input').checked&&!v.paused&&b&&(t>=b||t<a-.001))v.currentTime=a;
+q('output').textContent=t.toFixed(3)+' s';c.clearRect(0,0,900,64);c.fillStyle='#60bcad';wave.forEach((x,i)=>c.fillRect(i*900/wave.length,32-x/4,2,x/2));c.fillStyle='white';c.fillRect(t/v.duration*900,0,2,64)}requestAnimationFrame(tick)}
+v.onended=()=>{if(q('input').checked){v.currentTime=a;v.play()}};if(!wave.length)q('canvas').hidden=true;tick()
+</script></html>

@@ -1,2 +1,24 @@
-# animation-design-thinking
-动画设计 Skill 2.2，涵盖原创编导、参考片拆解、动态分镜、技术试片与六视角审片。
+# 动画设计思考 2.2
+
+从原创故事或参考片出发，用动态分镜验证节奏，再对照技术样片并复查成片。
+
+## 安装
+
+下载仓库 ZIP 并解压，将包含 [SKILL.md](SKILL.md) 的目录命名为 `animation-design-thinking`，保留子目录结构，放入所用工具的技能目录。
+
+| 工具 | 用户技能目录 |
+| --- | --- |
+| Codex | `~/.codex/skills/` |
+| Claude Code | `~/.claude/skills/` |
+| WorkBuddy | `~/.workbuddy/skills/` |
+| DeepSeek Harness | `~/.dsh/skills/` |
+
+打开新会话，用技能名 `animation-design-thinking` 和具体任务调用。
+
+## 示例
+
+> 做一段两只手交接纸飞机的动画。先用动态分镜验证动作，再试拍最难的交接段，给我样片确认。
+
+[镜头与复测模板](templates/) · [调用示例](references/prompts.md) · [试片与回退](references/decisions.md)
+
+媒体分析工具见 [scripts/media.py](scripts/media.py)。实际渲染和媒体处理取决于本机工具。第三方参考快照保留在 [upstream](references/upstream)，各自的许可文件随原文提供。
