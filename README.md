@@ -40,7 +40,7 @@
 
 ### 架构图
 
-[![动画设计思考 2.2工作流程](docs/architecture.svg)](docs/architecture.svg)
+[![动画设计思考 2.2工作流程](docs/architecture.png)](docs/architecture.svg)
 
 ## 安装方法
 
